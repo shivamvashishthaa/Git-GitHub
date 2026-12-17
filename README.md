@@ -4,6 +4,61 @@ A comprehensive Git handbook covering commands, flags, configurations, branching
 
 ---
 
+# 📑 Table of Contents
+
+1. [Introduction to Git](#1-introduction-to-git)
+2. [Git Installation & Version](#2-git-installation--version)
+3. [Git Global Configuration](#3-git-global-configuration)
+4. [Git Repository Commands](#4-git-repository-commands)
+5. [Git Add Commands](#5-git-add-commands)
+6. [Git Commit Commands](#6-git-commit-commands)
+7. [Git Log Commands](#7-git-log-commands)
+8. [Git Diff Commands](#8-git-diff-commands)
+9. [Git Restore Commands](#9-git-restore-commands)
+10. [Git Reset Commands](#10-git-reset-commands)
+11. [Git Revert Commands](#11-git-revert-commands)
+12. [Git Remove & Rename Commands](#12-git-remove--rename-commands)
+13. [Git Branch Commands](#13-git-branch-commands)
+14. [Git Switch vs Checkout](#14-git-switch-vs-checkout)
+15. [Git Merge Commands](#15-git-merge-commands)
+16. [Git Rebase Commands](#16-git-rebase-commands)
+17. [Git Cherry-Pick Commands](#17-git-cherry-pick-commands)
+18. [Git Stash Commands](#18-git-stash-commands)
+19. [Git Remote Commands](#19-git-remote-commands)
+20. [Git Fetch Commands](#20-git-fetch-commands)
+21. [Git Pull Commands](#21-git-pull-commands)
+22. [Git Push Commands](#22-git-push-commands)
+23. [Git Tag Commands](#23-git-tag-commands)
+24. [Git Show Command](#24-git-show-command)
+25. [Git Blame Command](#25-git-blame-command)
+26. [Git Grep Command](#26-git-grep-command)
+27. [Git Clean Command](#27-git-clean-command)
+28. [Git Reflog Commands](#28-git-reflog-commands)
+29. [Git Bisect Commands](#29-git-bisect-commands)
+30. [Git Archive Command](#30-git-archive-command)
+31. [Git Worktree Commands](#31-git-worktree-commands)
+32. [Git Submodule Commands](#32-git-submodule-commands)
+33. [Git Hooks](#33-git-hooks)
+34. [Git .gitignore Configuration](#34-git-gitignore-configuration)
+35. [.gitattributes Configuration](#35-gitattributes-configuration)
+36. [Git Aliases](#36-git-aliases)
+37. [Git Global Options](#37-git-global-options)
+38. [Git Authentication & SSH](#38-git-authentication--ssh)
+39. [Git Credential Configuration](#39-git-credential-configuration)
+40. [Git Conflict Resolution](#40-git-conflict-resolution)
+41. [GitHub Pull Request Workflow](#41-github-pull-request-workflow)
+42. [Important Git Workflows](#42-important-git-workflows)
+43. [Git Troubleshooting](#43-git-troubleshooting)
+44. [Advanced Git Commands](#44-advanced-git-commands)
+45. [Git Environment Variables](#45-git-environment-variables)
+46. [Important Git Configuration Reference](#46-important-git-configuration-reference)
+47. [Git Command Safety Reference](#47-git-command-safety-reference)
+48. [Git Help & Complete Command Discovery](#48-git-help--complete-command-discovery)
+49. [Git Learning Checklist](#49-git-learning-checklist)
+50. [Quick Command Cheat Sheet](#50-quick-command-cheat-sheet)
+
+---
+
 # 1. Introduction to Git
 
 Git ek Distributed Version Control System (DVCS) hai jo source code aur files mein hone wale changes ko track karta hai.
